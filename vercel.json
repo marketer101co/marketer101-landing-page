@@ -1,0 +1,15 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "redirects": [
+    {
+      "destination": "https://hop.clickbank.net/?affiliate=mkt101co&vendor=thegeniusx&pid=vsl",
+      "permanent": false,
+      "source": "/go/genius-switch"
+    },
+    {
+      "destination": "https://hop.clickbank.net/?affiliate=mkt101co&vendor=phytomem&pid=v1&tid=bridge",
+      "permanent": false,
+      "source": "/go/phytomem-review"
+    }
+  ]
+}

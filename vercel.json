@@ -15,6 +15,16 @@
       "destination": "https://9ad0a6us3pc3tsb5-p19jh09yu.hop.clickbank.net/?&tid=instadoodle1",
       "permanent": false,
       "source": "/go/instadoodle"
+    },
+    {
+      "destination": "https://hop.clickbank.net/?affiliate=mkt101co&vendor=thegeniusx&pid=vsl&tid=geniusfbdec19",
+      "permanent": false,
+      "source": "/go/genius-fb-dec19"
+    },
+    {
+      "destination": "https://hop.clickbank.net/?affiliate=mkt101co&vendor=thegeniusx&pid=vsl&tid=geniusthdec19",
+      "permanent": false,
+      "source": "/go/genius-th-dec19"
     }
   ]
 }

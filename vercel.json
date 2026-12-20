@@ -25,6 +25,31 @@
       "destination": "https://hop.clickbank.net/?affiliate=mkt101co&vendor=thegeniusx&pid=vsl&tid=geniusthdec19",
       "permanent": false,
       "source": "/go/genius-th-dec19"
+    },
+    {
+      "destination": "https://jvz1.com/c/3663505/452589/?tid=aibizbridge",
+      "permanent": false,
+      "source": "/go/aibizengine"
+    },
+    {
+      "destination": "https://jvz1.com/c/3663505/452589/?tid=aibizfb",
+      "permanent": false,
+      "source": "/go/aibizengine-fb"
+    },
+    {
+      "destination": "https://jvz1.com/c/3663505/452589/?tid=aibizthreads",
+      "permanent": false,
+      "source": "/go/aibizengine-threads"
+    },
+    {
+      "destination": "https://jvz1.com/c/3663505/452589/?tid=aibiztiktok",
+      "permanent": false,
+      "source": "/go/aibizengine-tiktok"
+    },
+    {
+      "destination": "https://jvz1.com/c/3663505/452589/?tid=aibizx",
+      "permanent": false,
+      "source": "/go/aibizengine-x"
     }
   ]
 }

@@ -75,6 +75,36 @@
       "destination": "https://hop.clickbank.net/?affiliate=mkt101co&vendor=thegeniusx&pid=vsl&tid=geniustiktokdec21",
       "permanent": false,
       "source": "/go/genius-tiktok-dec21"
+    },
+    {
+      "destination": "https://hop.clickbank.net/?affiliate=mkt101co&vendor=thegeniusx&pid=vsl&tid=geniusfbdec23",
+      "permanent": false,
+      "source": "/go/genius-fb-dec23"
+    },
+    {
+      "destination": "https://hop.clickbank.net/?affiliate=mkt101co&vendor=thegeniusx&pid=vsl&tid=geniusthreadsdec23",
+      "permanent": false,
+      "source": "/go/genius-threads-dec23"
+    },
+    {
+      "destination": "https://hop.clickbank.net/?affiliate=mkt101co&vendor=thegeniusx&pid=vsl&tid=geniusigdec23",
+      "permanent": false,
+      "source": "/go/genius-ig-dec23"
+    },
+    {
+      "destination": "https://hop.clickbank.net/?affiliate=mkt101co&vendor=thegeniusx&pid=vsl&tid=geniusxdec23",
+      "permanent": false,
+      "source": "/go/genius-x-dec23"
+    },
+    {
+      "destination": "https://hop.clickbank.net/?affiliate=mkt101co&vendor=thegeniusx&pid=vsl&tid=geniustiktokdec23",
+      "permanent": false,
+      "source": "/go/genius-tiktok-dec23"
+    },
+    {
+      "destination": "https://hop.clickbank.net/?affiliate=mkt101co&vendor=thegeniusx&pid=vsl&tid=geniusytdec23",
+      "permanent": false,
+      "source": "/go/genius-yt-dec23"
     }
   ]
 }

@@ -2,7 +2,7 @@
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "redirects": [
     {
-      "destination": "https://hop.clickbank.net/?affiliate=mkt101co&vendor=thegeniusx&pid=vsl",
+      "destination": "/",
       "permanent": false,
       "source": "/go/genius-switch"
     },
@@ -105,6 +105,56 @@
       "destination": "https://hop.clickbank.net/?affiliate=mkt101co&vendor=thegeniusx&pid=vsl&tid=geniusytdec23",
       "permanent": false,
       "source": "/go/genius-yt-dec23"
+    },
+    {
+      "destination": "https://hop.clickbank.net/?affiliate=mkt101co&vendor=thegeniusx&pid=vsl&tid=geniustop",
+      "permanent": false,
+      "source": "/go/genius-top"
+    },
+    {
+      "destination": "https://hop.clickbank.net/?affiliate=mkt101co&vendor=thegeniusx&pid=vsl&tid=geniusoffer",
+      "permanent": false,
+      "source": "/go/genius-offer"
+    },
+    {
+      "destination": "https://hop.clickbank.net/?affiliate=mkt101co&vendor=thegeniusx&pid=vsl&tid=geniushookbtop",
+      "permanent": false,
+      "source": "/go/genius-hookb-top"
+    },
+    {
+      "destination": "https://hop.clickbank.net/?affiliate=mkt101co&vendor=thegeniusx&pid=vsl&tid=geniushookboffer",
+      "permanent": false,
+      "source": "/go/genius-hookb-offer"
+    },
+    {
+      "destination": "https://hop.clickbank.net/?affiliate=mkt101co&vendor=thegeniusx&pid=vsl&tid=geniushookatop",
+      "permanent": false,
+      "source": "/go/genius-hooka-top"
+    },
+    {
+      "destination": "https://hop.clickbank.net/?affiliate=mkt101co&vendor=thegeniusx&pid=vsl&tid=geniushookaoffer",
+      "permanent": false,
+      "source": "/go/genius-hooka-offer"
+    },
+    {
+      "destination": "https://hop.clickbank.net/?affiliate=mkt101co&vendor=thegeniusx&pid=vsl&tid=geniusreviewtop",
+      "permanent": false,
+      "source": "/go/genius-review-top"
+    },
+    {
+      "destination": "https://hop.clickbank.net/?affiliate=mkt101co&vendor=thegeniusx&pid=vsl&tid=geniusreviewoffer",
+      "permanent": false,
+      "source": "/go/genius-review-offer"
+    },
+    {
+      "destination": "https://hop.clickbank.net/?affiliate=mkt101co&vendor=thegeniusx&pid=vsl&tid=geniuscaregivertop",
+      "permanent": false,
+      "source": "/go/genius-caregiver-top"
+    },
+    {
+      "destination": "https://hop.clickbank.net/?affiliate=mkt101co&vendor=thegeniusx&pid=vsl&tid=geniuscaregiveroffer",
+      "permanent": false,
+      "source": "/go/genius-caregiver-offer"
     }
   ]
 }
